@@ -1,0 +1,20 @@
+- name: read_document
+  enabled: true
+  rate_limit_per_minute: 30
+  audit_log: true
+
+- name: send_email
+  enabled: true
+  arg_validators:
+    to: '^[\w._%+-]+@(yourcompany\.com|approved-partner\.com)$'
+  rate_limit_per_minute: 5
+  requires_human_approval: true
+  audit_log: true
+
+- name: execute_sql
+  enabled: false
+  audit_log: true
+
+- name: delete_record
+  enabled: false
+  audit_log: true

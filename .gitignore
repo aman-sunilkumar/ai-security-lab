@@ -1,0 +1,8 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+data/vulnerable_apps/
+data/advisories/cache/
+data/advisories/*.db
+.DS_Store
